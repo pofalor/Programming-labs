@@ -1,0 +1,78 @@
+## Visual Studio / C++ (MSVC)
+
+# Пользовательские настройки и кэш Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+
+# Каталоги сборки
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+ipch/
+
+# Результаты компиляции и линковки
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.pch
+*.tlog
+*.res
+*.rsp
+*.tli
+*.tlh
+*.iobj
+*.ipdb
+*.map
+*.aps
+*.log
+*.vsidx
+*.lock
+
+# CMake (на случай, если появится)
+[Bb]uild/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake.stamp
+
+# vcpkg
+vcpkg_installed/
+
+## Прочие редакторы
+.vscode/
+.idea/
+*.swp
+*~
+
+## Операционная система
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+# macOS
+.DS_Store
